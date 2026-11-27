@@ -2,7 +2,7 @@
 ### Senior Full Stack AI Engineer & Distributed Systems Architect
 
 [![Live Portfolio](https://img.shields.io/badge/Portfolio-akmalkhaniub.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akmalkhaniub.github.io)
-[![Engineering Blog](https://img.shields.io/badge/Tech_Blog-451_Deep--Dive_Articles-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://akmalkhaniub.github.io/blog/index.html)
+[![Engineering Blog](https://img.shields.io/badge/Tech_Blog-457_Deep--Dive_Articles-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://akmalkhaniub.github.io/blog/index.html)
 [![Projects Directory](https://img.shields.io/badge/Systems_Directory-116_Production_Projects-10b981?style=for-the-badge&logo=github&logoColor=white)](https://akmalkhaniub.github.io/projects.html)
 [![Competitive Hackathons](https://img.shields.io/badge/AI_Hackathons-17_Sprints_(Devpost_·_NeurIPS_·_Kaggle)-f59e0b?style=for-the-badge&logo=trophy&logoColor=white)](https://akmalkhaniub.github.io/hackathons.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akmal-khan-332000250/)
@@ -61,7 +61,7 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## ✍️ Latest Deep-Tech Articles (From [447 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+## ✍️ Latest Deep-Tech Articles (From [457 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
 
 - **[Architecting Enterprise Microsoft AI (AB-100): Hybrid Copilot Studio + Foundry OBO, Pre-Trimmed Purview RAG, and Service Bus DLQ Resilience](https://akmalkhaniub.github.io/blog/architecting-microsoft-ai-agentic-suite-ab100-copilot-studio-foundry-fabric-rag.html)** *(Nov 2, 2026)*
 - **[Engineering NexusRec AI: Multimodal Visual-Semantic Retail Discovery with PyTorch Two-Tower Retrieval, Qdrant Hybrid RRF, and Thompson Sampling Bandits](https://akmalkhaniub.github.io/blog/engineering-nexusrec-multimodal-two-tower-pytorch-qdrant-hybrid-rrf-recsys.html)** *(Oct 31, 2026)*
@@ -76,7 +76,7 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 ---
 
 ## 📬 Contact & Links
-- 🌐 **Portfolio & Full 114-Project Directory:** [https://akmalkhaniub.github.io/projects.html](https://akmalkhaniub.github.io/projects.html)
+- 🌐 **Portfolio & Full 116-Project Directory:** [https://akmalkhaniub.github.io/projects.html](https://akmalkhaniub.github.io/projects.html)
 - 🏆 **Competitive AI Hackathons Hub:** [https://akmalkhaniub.github.io/hackathons.html](https://akmalkhaniub.github.io/hackathons.html)
 - 🎓 **Google Scholar / 29 Research Publications:** [https://akmalkhaniub.github.io/publications.html](https://akmalkhaniub.github.io/publications.html)
 - 📧 **Email:** [akmalkhaniub@gmail.com](mailto:akmalkhaniub@gmail.com) · [akmal.shahbaz@iub.edu.pk](mailto:akmal.shahbaz@iub.edu.pk)
