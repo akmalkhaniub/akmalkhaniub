@@ -2,8 +2,8 @@
 ### Senior Full Stack AI Engineer & Distributed Systems Architect
 
 [![Live Portfolio](https://img.shields.io/badge/Portfolio-akmalkhaniub.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akmalkhaniub.github.io)
-[![Engineering Blog](https://img.shields.io/badge/Tech_Blog-457_Deep--Dive_Articles-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://akmalkhaniub.github.io/blog/index.html)
-[![Projects Directory](https://img.shields.io/badge/Systems_Directory-116_Production_Projects-10b981?style=for-the-badge&logo=github&logoColor=white)](https://akmalkhaniub.github.io/projects.html)
+[![Engineering Blog](https://img.shields.io/badge/Tech_Blog-458_Deep--Dive_Articles-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://akmalkhaniub.github.io/blog/index.html)
+[![Projects Directory](https://img.shields.io/badge/Systems_Directory-117_Production_Projects-10b981?style=for-the-badge&logo=github&logoColor=white)](https://akmalkhaniub.github.io/projects.html)
 [![Competitive Hackathons](https://img.shields.io/badge/AI_Hackathons-17_Sprints_(Devpost_·_NeurIPS_·_Kaggle)-f59e0b?style=for-the-badge&logo=trophy&logoColor=white)](https://akmalkhaniub.github.io/hackathons.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akmal-khan-332000250/)
 
@@ -26,7 +26,7 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## 🌟 Flagship Production Systems (Selected from [116 Projects](https://akmalkhaniub.github.io/projects.html))
+## 🌟 Flagship Production Systems (Selected from [117 Projects](https://akmalkhaniub.github.io/projects.html))
 
 ### 1. ☁️ Google Cloud, Microsoft AI, Copilot Studio & Enterprise Cloud Suites
 - **[Google Cloud Professional Agentic Architect Suite (12-Pillar Enterprise Platform)](https://github.com/akmalkhaniub/google-cloud-agentic-architect-suite)** — Spec-Driven 12-pillar GCP platform unifying **Vertex AI Reasoning Engine** (`Gemini 1.5 Pro/Flash`), **Workload Identity Federation & Model Armor** (100% UPIA/XPIA defense), **Cloud DLP & Dataplex Grounded RAG**, **Cloud Pub/Sub DLQ & Cloud Trace**, **Memorystore Redis Vector**, **BigQuery Continuous Eval**, **FastMCP** (`LIVE_SPEND` OIDC gate), **Eventarc A2A Circuit Breaker**, **Prompt Registry & PSI Drift Auto-Rollback**, **EU AI Act / GDPR Art. 17 / C2PA**, **SSE Streaming Bus**, and **Multi-Region Sovereignty / GSU FinOps** (12/12 eval gates & 32/32 `pytest` tests passing).
@@ -61,7 +61,9 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## ✍️ Latest Deep-Tech Articles (From [457 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+## ✍️ Latest Deep-Tech Articles (From [458 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+
+- **[Polyglot Blast-Radius Topology, Tarjan SCC Cycle Detection, and Zero-Mock MCP 2026-07-28 QA Studios](https://akmalkhaniub.github.io/blog/polyglot-blast-radius-tarjan-scc-and-deterministic-mcp-2026-qa-studios.html)** *(Nov 28, 2026)*
 
 - **[Architecting Enterprise Microsoft AI (AB-100): Hybrid Copilot Studio + Foundry OBO, Pre-Trimmed Purview RAG, and Service Bus DLQ Resilience](https://akmalkhaniub.github.io/blog/architecting-microsoft-ai-agentic-suite-ab100-copilot-studio-foundry-fabric-rag.html)** *(Nov 2, 2026)*
 - **[Engineering NexusRec AI: Multimodal Visual-Semantic Retail Discovery with PyTorch Two-Tower Retrieval, Qdrant Hybrid RRF, and Thompson Sampling Bandits](https://akmalkhaniub.github.io/blog/engineering-nexusrec-multimodal-two-tower-pytorch-qdrant-hybrid-rrf-recsys.html)** *(Oct 31, 2026)*
@@ -76,7 +78,7 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 ---
 
 ## 📬 Contact & Links
-- 🌐 **Portfolio & Full 116-Project Directory:** [https://akmalkhaniub.github.io/projects.html](https://akmalkhaniub.github.io/projects.html)
+- 🌐 **Portfolio & Full 117-Project Directory:** [https://akmalkhaniub.github.io/projects.html](https://akmalkhaniub.github.io/projects.html)
 - 🏆 **Competitive AI Hackathons Hub:** [https://akmalkhaniub.github.io/hackathons.html](https://akmalkhaniub.github.io/hackathons.html)
 - 🎓 **Google Scholar / 29 Research Publications:** [https://akmalkhaniub.github.io/publications.html](https://akmalkhaniub.github.io/publications.html)
 - 📧 **Email:** [akmalkhaniub@gmail.com](mailto:akmalkhaniub@gmail.com) · [akmal.shahbaz@iub.edu.pk](mailto:akmal.shahbaz@iub.edu.pk)
