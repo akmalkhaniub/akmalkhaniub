@@ -2,7 +2,7 @@
 ### Senior Full Stack AI Engineer & Distributed Systems Architect
 
 [![Live Portfolio](https://img.shields.io/badge/Portfolio-akmalkhaniub.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akmalkhaniub.github.io)
-[![Engineering Blog](https://img.shields.io/badge/Tech_Blog-458_Deep--Dive_Articles-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://akmalkhaniub.github.io/blog/index.html)
+[![Engineering Blog](https://img.shields.io/badge/Tech_Blog-459_Deep--Dive_Articles-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://akmalkhaniub.github.io/blog/index.html)
 [![Projects Directory](https://img.shields.io/badge/Systems_Directory-117_Production_Projects-10b981?style=for-the-badge&logo=github&logoColor=white)](https://akmalkhaniub.github.io/projects.html)
 [![Competitive Hackathons](https://img.shields.io/badge/AI_Hackathons-17_Sprints_(Devpost_·_NeurIPS_·_Kaggle)-f59e0b?style=for-the-badge&logo=trophy&logoColor=white)](https://akmalkhaniub.github.io/hackathons.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akmal-khan-332000250/)
@@ -61,8 +61,9 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## ✍️ Latest Deep-Tech Articles (From [458 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+## ✍️ Latest Deep-Tech Articles (From [459 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
 
+- **[Signed A2A v1.0.0 Meshes, W3C OTel-over-MCP Trace Continuity, Hybrid RRF Retrieval, and Minimum-Disruption Cycle Breakers](https://akmalkhaniub.github.io/blog/a2a-v1-signed-meshes-otel-mcp-2026-hybrid-rrf-and-cycle-breakers.html)** *(Nov 29, 2026)*
 - **[Polyglot Blast-Radius Topology, Tarjan SCC Cycle Detection, and Zero-Mock MCP 2026-07-28 QA Studios](https://akmalkhaniub.github.io/blog/polyglot-blast-radius-tarjan-scc-and-deterministic-mcp-2026-qa-studios.html)** *(Nov 28, 2026)*
 
 - **[Architecting Enterprise Microsoft AI (AB-100): Hybrid Copilot Studio + Foundry OBO, Pre-Trimmed Purview RAG, and Service Bus DLQ Resilience](https://akmalkhaniub.github.io/blog/architecting-microsoft-ai-agentic-suite-ab100-copilot-studio-foundry-fabric-rag.html)** *(Nov 2, 2026)*
