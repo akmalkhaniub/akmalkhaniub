@@ -61,12 +61,16 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## ✍️ Latest Deep-Tech Articles (From [463 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+## ✍️ Latest Deep-Tech Articles (From [467 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
 
+- **[Surviving 24-Hour Persistent Agents & 90-Day Model Sunsets: Compounding-Error Math, Checkpointed Sub-Tasks, and MoE-to-Frontier Cascades](https://akmalkhaniub.github.io/blog/surviving-24-hour-persistent-agents-90-day-model-sunsets-moe-cascades.html)** *(Dec 16, 2026)*
 - **[Deterministic Security & Cloud-Edge Auditing at Microsecond Speed: Inside Sentinel's 47-Commit December Wave](https://akmalkhaniub.github.io/blog/deterministic-security-cloud-edge-auditing-sentinel-december-wave.html)** *(Dec 15, 2026)*
+- **[Dissecting the December 2026 Kubernetes Control-Plane CVEs (1.37.4): CVE-2026-126533 OwnerReference Token Theft & CVE-2026-124275 CRD JSONPath Data Races](https://akmalkhaniub.github.io/blog/kubernetes-1-37-4-cve-2026-126533-ownerref-token-leak-cve-2026-124275-jsonpath-race.html)** *(Dec 13, 2026)*
 - **[Building Real-Time Bidirectional Agentic Studios with Google ADK: Warm Session Pools, Cycle-Safe Model Patching, and SHA-256 Audio Caching](https://akmalkhaniub.github.io/blog/google-adk-bidirectional-streaming-warm-sessions-sha256-audio-cache.html)** *(Dec 11, 2026)*
+- **[SQLite 3.55.0 (SQLITE_LIMIT_CTES) & Defending Autonomous SQL Agents Against Hostile Recursive CTEs](https://akmalkhaniub.github.io/blog/sqlite-3-55-0-sqlite-limit-ctes-defending-autonomous-sql-agents-dos.html)** *(Dec 9, 2026)*
 - **[Bypassing the Python GIL & Heap Allocations with Rust: 86x-837x Faster Fuzzy Matching (PyO3 + Rayon) and Zero-Copy Log Analytics (memmap2)](https://akmalkhaniub.github.io/blog/rust-pyo3-rayon-memmap2-bypassing-python-gil-zero-copy-analytics.html)** *(Dec 7, 2026)*
 - **[Next.js 16.5 route.go + Go 1.26 "Green Tea" Page-Level GC: Breaking the Single-Runtime BFF Bottleneck](https://akmalkhaniub.github.io/blog/nextjs-16-5-route-go-and-go-1-26-green-tea-gc-breaking-bff-bottleneck.html)** *(Dec 3, 2026)*
+- **[PostgreSQL 19 REPACK (CONCURRENTLY) & pg_plan_advice: Eliminating Table-Bloat Locks and Query-Plan Regressions in High-Write Ledgers](https://akmalkhaniub.github.io/blog/postgresql-19-repack-concurrently-pg-plan-advice-zero-downtime-ledgers.html)** *(Dec 1, 2026)*
 - **[Signed A2A v1.0.0 Meshes, W3C OTel-over-MCP Trace Continuity, Hybrid RRF Retrieval, and Minimum-Disruption Cycle Breakers](https://akmalkhaniub.github.io/blog/a2a-v1-signed-meshes-otel-mcp-2026-hybrid-rrf-and-cycle-breakers.html)** *(Nov 29, 2026)*
 - **[Polyglot Blast-Radius Topology, Tarjan SCC Cycle Detection, and Zero-Mock MCP 2026-07-28 QA Studios](https://akmalkhaniub.github.io/blog/polyglot-blast-radius-tarjan-scc-and-deterministic-mcp-2026-qa-studios.html)** *(Nov 28, 2026)*
 
