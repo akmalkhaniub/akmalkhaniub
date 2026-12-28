@@ -61,8 +61,12 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## ✍️ Latest Deep-Tech Articles (From [467 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+## ✍️ Latest Deep-Tech Articles (From [471 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
 
+- **[Sentinel's 57-Commit Year-End Hardening Wave: Post-Quantum Hybrid TLS (X25519MLKEM768), DNS-Rebinding SSRF, Fencing-Token Split-Brain & LLM Schema Locks](https://akmalkhaniub.github.io/blog/sentinel-yearend-hardening-pqc-tls-ssrf-fencing-tokens-llm-schema-locks.html)** *(Dec 29, 2026)*
+- **[The AI-Assisted Zero-Day Wave (Oracle24Shell, Linux TUN CVEs) & Why Memory-Safe Edge Parsers Win in 2027](https://akmalkhaniub.github.io/blog/ai-zero-day-wave-oracle24shell-linux-tun-memory-safe-edge-parsers-2027.html)** *(Dec 26, 2026)*
+- **[Node.js 26.15.1 Emergency Patch (CVE-2026-143945, CVSS 9.8): Inside V8 JSON.parse() Use-After-Free RCE & Defending JSON-RPC / MCP Gateways](https://akmalkhaniub.github.io/blog/nodejs-26-15-1-cve-2026-143945-v8-json-parse-uaf-mcp-gateway-guard.html)** *(Dec 22, 2026)*
+- **[TypeScript 7.1 Stable (v7.1.2): Inside the Native Go Compiler's Programmatic API (typescript/sync, async, fs, ast)](https://akmalkhaniub.github.io/blog/typescript-7-1-stable-native-go-programmatic-api-sync-fs-ast.html)** *(Dec 19, 2026)*
 - **[Surviving 24-Hour Persistent Agents & 90-Day Model Sunsets: Compounding-Error Math, Checkpointed Sub-Tasks, and MoE-to-Frontier Cascades](https://akmalkhaniub.github.io/blog/surviving-24-hour-persistent-agents-90-day-model-sunsets-moe-cascades.html)** *(Dec 16, 2026)*
 - **[Deterministic Security & Cloud-Edge Auditing at Microsecond Speed: Inside Sentinel's 47-Commit December Wave](https://akmalkhaniub.github.io/blog/deterministic-security-cloud-edge-auditing-sentinel-december-wave.html)** *(Dec 15, 2026)*
 - **[Dissecting the December 2026 Kubernetes Control-Plane CVEs (1.37.4): CVE-2026-126533 OwnerReference Token Theft & CVE-2026-124275 CRD JSONPath Data Races](https://akmalkhaniub.github.io/blog/kubernetes-1-37-4-cve-2026-126533-ownerref-token-leak-cve-2026-124275-jsonpath-race.html)** *(Dec 13, 2026)*
