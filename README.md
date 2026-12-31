@@ -61,9 +61,14 @@ I build end-to-end intelligent systems across the stack: **enterprise Microsoft 
 
 ---
 
-## ✍️ Latest Deep-Tech Articles (From [471 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
+## ✍️ Latest Deep-Tech Articles (From [476 Published Essays](https://akmalkhaniub.github.io/blog/index.html))
 
+- **[AP2 Cryptographic Mandates & HTTP x402 Settlement: Engineering Zero-Dispute Agentic Commerce Without Ambient Card Authority](https://akmalkhaniub.github.io/blog/ap2-cryptographic-mandates-and-x402-machine-payments-agentic-commerce.html)** *(Dec 31, 2026)*
 - **[Sentinel's 57-Commit Year-End Hardening Wave: Post-Quantum Hybrid TLS (X25519MLKEM768), DNS-Rebinding SSRF, Fencing-Token Split-Brain & LLM Schema Locks](https://akmalkhaniub.github.io/blog/sentinel-yearend-hardening-pqc-tls-ssrf-fencing-tokens-llm-schema-locks.html)** *(Dec 29, 2026)*
+- **[Beating Context Rot & the Compaction Cliff: Asynchronous Progressive Compaction (APEC), Policy Pinning, and Memory Admission Control](https://akmalkhaniub.github.io/blog/beating-context-rot-and-the-compaction-cliff-async-progressive-compaction-apec.html)** *(Dec 28, 2026)*
+- **[Why Agent Sandboxes Waste 80% of Cluster RAM: Agent-Aware Memory Tiering (Ambar), Two-Tier MicroVM Isolation, and Credential Firewalls](https://akmalkhaniub.github.io/blog/agent-aware-sandbox-memory-tiering-ambar-two-tier-microvm-isolation.html)** *(Dec 24, 2026)*
+- **[Disaggregated Persistent KV Caches (PD-KVC) for Multi-Agent Handoffs: Eliminating 100k-Token Prefill Storms Across Distributed Inference Fabrics](https://akmalkhaniub.github.io/blog/disaggregated-persistent-kv-caches-pd-kvc-long-horizon-agent-handoffs.html)** *(Dec 21, 2026)*
+- **[System-1 vs. System-2 Computer-Use Agents: Fast Accessibility-Tree Grounding, Indirect DOM Prompt-Injection Firewalls, and Cryptographic Session Proofs](https://akmalkhaniub.github.io/blog/system-1-vs-system-2-computer-use-agents-dom-grounding-and-containment-proofs.html)** *(Dec 18, 2026)*
 - **[The AI-Assisted Zero-Day Wave (Oracle24Shell, Linux TUN CVEs) & Why Memory-Safe Edge Parsers Win in 2027](https://akmalkhaniub.github.io/blog/ai-zero-day-wave-oracle24shell-linux-tun-memory-safe-edge-parsers-2027.html)** *(Dec 26, 2026)*
 - **[Node.js 26.15.1 Emergency Patch (CVE-2026-143945, CVSS 9.8): Inside V8 JSON.parse() Use-After-Free RCE & Defending JSON-RPC / MCP Gateways](https://akmalkhaniub.github.io/blog/nodejs-26-15-1-cve-2026-143945-v8-json-parse-uaf-mcp-gateway-guard.html)** *(Dec 22, 2026)*
 - **[TypeScript 7.1 Stable (v7.1.2): Inside the Native Go Compiler's Programmatic API (typescript/sync, async, fs, ast)](https://akmalkhaniub.github.io/blog/typescript-7-1-stable-native-go-programmatic-api-sync-fs-ast.html)** *(Dec 19, 2026)*
